@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ejemplo Responsivo</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: sans-serif;
+            display: flex;
+        }
+
+        .caja {
+            background: lightseagreen;
+            padding: 5%;
+            font-size: 2vw;
+            /* escala según el ancho de la ventana */
+        }
+
+        @media (max-width: 480px) {
+            body {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="caja">Este es un diseño responsivo</div>
+    <div class="caja">Este es un diseño responsivo</div>
+    <div class="caja">Este es un diseño responsivo</div>
+</body>
+
+</html>
